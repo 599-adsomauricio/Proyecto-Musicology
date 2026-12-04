@@ -26,3 +26,6 @@ header{
     height: 20px;
     
 }
+.hero{
+    background-image: url('../assets/images/background.png');
+}
