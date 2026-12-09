@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
-
+/*-----------------encabezado---------------------*/
 *{
     margin:0;
     padding: auto;
@@ -24,7 +24,7 @@ header{
 .lupa{
 
     height: 20px;
-    
+/*------------------------primer esquema-------------------------*/    
 }
 .hero{
     display:flex;
@@ -66,5 +66,52 @@ header{
 }
 .hero-content a:hover{
     background-color: #ff6309;
+}
+/*---------------segundo esquema-------------------------*/
+.dance-tour{
+    background-color: #ff6309;
+    color: #ffffff;
+    padding: 80px 20px;
+    text-align: center;
+}
+.dance-tour h2{
+    font-family:'Oswald', sans-serif;
+    font-size: 50px;
+    margin-bottom: 15px;
+    
+}
+.dance-tour p{
+    max-width: 550px;
+    margin: 0 auto;
+    line-height: 1.4;
+}
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+.tour-card {
+    width: 300px;
+}
+.tour-card img {
+    width: 100%;
+    display: block;
+}
+.card-info {
+    background-color: #303030;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+.card-info h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 26px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+.card-info p {
+    font-size: 16px;
+    line-height: 1.5;
 }
    
