@@ -2,7 +2,7 @@
 /*-----------------encabezado---------------------*/
 *{
     margin:0;
-    padding: auto;
+    padding: 0;
     box-sizing: border-box;
 }
 body{
@@ -22,149 +22,193 @@ header{
     cursor: pointer;
 }
 .lupa{
-
     height: 20px;
-/*------------------------primer esquema-------------------------*/    
-}
+    cursor: pointer;
+   
+}/*------------------------primer esquema-------------------------*/ 
 .hero{
     display:flex;
     flex-direction: column;
     justify-content: flex-end;
-    padding: 0 40px 40px;
+    padding: 0 60px 60px 70px;
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
     background-image: url('../assets/images/background.png');
-    height: 600px;
-    min-height: 80vh;
+    width: 100%;
+    height: 78vh;
+    
+    
     
 }
 .hero-content{
-    max-width: 400px;
+    max-width: 635px;
+    color: #fff;
+    text-align: left;
 
 }
 .hero-content h1{
-    font-family: 'Oswald', sans-serif;
-    display: inline-block;
-    font-weight: normal;
-    font-size: 50px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 96px;
+    line-height: 100px;
     color: #fff;
-    margin-bottom: 20px;
+    margin-bottom: 16px;
+    letter-spacing: -2px;
 }
 .hero-content p{
-    font-size: 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 33px;
     color: #fff;
     margin-bottom: 30px;
 }
 .hero-content a{
     display: inline-block;
+    font-family: 'Oswald', sans-serif;
+    font-size: 21px;
+    font-weight: 400;
     background-color: #ff6309;
     color: #fff;
-    padding: 10px 20px;
+    padding: 12px 72px;
     text-decoration: none;
-    border-radius: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
     transition: background-color 0.3s ease;
 }
 .hero-content a:hover{
-    background-color: #ff6309;
+    background-color: #e05300;
 }
 /*---------------segundo esquema-------------------------*/
 .dance-tour{
     background-color: #ff6309;
     color: #ffffff;
-    padding: 80px 20px;
+    padding: 75px 20px 65px;
     text-align: center;
 }
 .dance-tour h2{
     font-family:'Oswald', sans-serif;
-    font-size: 50px;
-    margin-bottom: 15px;
+    font-size: 56px;
+    line-height: 64px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
     
 }
-.dance-tour p{
-    max-width: 550px;
+.dance-tour > p{
+    max-width: 650px;
+    font-size: 20px;
+    line-height: 27px;
+    font-weight: 400;
     margin: 0 auto;
-    line-height: 1.4;
+   
 }
 .cards-container {
     display: flex;
     justify-content: center;
-    gap: 30px;
-    margin-top: 40px;
+    flex-wrap: wrap;
+    gap: 48px;
+    margin-top: 48px;
+    
 }
 .tour-card {
-    width: 300px;
+    width: 275px;
 }
 .tour-card img {
-    width: 100%;
+    width: 275px;
+    height: 265px;
+    object-fit: cover;
     display: block;
 }
 .card-info {
     background-color: #303030;
     color: #fff;
-    padding: 20px;
+    padding: 20px 18px 20px;
     text-align: center;
 }
 .card-info h3 {
     font-family: 'Oswald', sans-serif;
-    font-size: 26px;
-    font-weight: normal;
-    margin-bottom: 10px;
+    font-size: 28px;
+    line-height: 34px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
 }
 .card-info p {
-    font-size: 16px;
-    line-height: 1.5;
+    font-size: 15px;
+    line-height: 20px;
+    max-width: 235px;
+    margin: 0 auto;
 }
 /*-------------------tercer esquema-------------------*/
 
 .pricing{
     background-color: #303030;
     color: #ffffff;
-    padding: 80px 20px;
+    padding: 75px 20px 80px;
     text-align: center;
 }
 .pricing h2{  
     font-family:'Oswald', sans-serif;
-    font-size: 50px;
-    margin-bottom: 15px;
+    font-size: 56px;
+    line-height: 64px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
 }
 .pricing p{
-    max-width: 550px;
+    max-width: 640px;
+    font-size: 20px;
+    line-height: 27px;
+    font-weight: 400;
     margin: 0 auto 50px auto; /*separando el parrafo de las tarjetas*/
-    line-height: 1.4;
+    
 }
 .pricing-container{
    display: flex;
    justify-content: center;
-   gap: 30px;
+   flex-wrap: wrap;
+   gap: 45px;
 }
 .pricing-card {
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 280px;
+  width: 275px;
   background-color: #ff6309;
   color: #fff;
-  padding: 40px 20px 20px 20px;
+  padding: 50px 20px 20px 20px;
   text-align: center;
   border-radius: 6px;
 }
 
 .pricing-card img {
-  width: 75px;
-  margin-bottom: 25px;
+  width: 78px;
+  height: 86px;
+  object-fit: contain;
+  margin-bottom: 26px;
 }
 
 .pricing-card h3 {
   font-family: 'Oswald', sans-serif;
-  font-size: 26px;
-  font-weight: normal;
-  margin-bottom: 15px;
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
 }
 
 .pricing-card p {
   font-size: 15px;
-  line-height: 1.4;
-  margin-bottom: 25px;
+  line-height: 21px;
+  max-width: 230px;
+  margin: 0 auto 24px auto;
 }
 
 .pricing-card a {
@@ -172,8 +216,30 @@ header{
   width: 100%;
   background-color: #303030;
   color: #fff;
-  padding: 12px 0;
+  font-family: 'Oswald', sans-serif;
+  font-size: 21px;
+  line-height: 26px;
+  font-weight: 400;
+  padding: 11px 0;
   text-align: center;
   text-decoration: none;
   border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.pricing-card a:hover {
+  background-color: #e05300;
+}
+/*___________footer___________*/
+footer {
+    background-color: #ff6309;
+    color: #fff;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+footer p {
+
+    font-size: 12px;
+    line-height: 1.5;
 }
